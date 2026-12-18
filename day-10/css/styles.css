@@ -24,3 +24,9 @@ a {
 nav a {
     text-decoration: none;
 }
+#main-title {
+    text-transform: uppercase;
+}
+.card {
+    background-color: white;
+}
