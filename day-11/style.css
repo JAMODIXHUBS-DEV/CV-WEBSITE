@@ -3,8 +3,9 @@ body {
 }
 .heading {
     color: blue;
+
 }
 
-.heading {
-    color: green;
+h1 {
+    color: orange;
 }
