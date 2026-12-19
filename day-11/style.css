@@ -17,9 +17,9 @@ on my Android device.
 /*
 Specificity scores:
 
-1. h1              = 0,0,0,1
-2. .heading        = 0,0,1,0
-3. #title          = 0,1,0,0
-4. body h1         = 0,0,0,2
-5. #title .heading = 0,1,1,0
+1. h1 = 0,0,0,1
+2. .heading = 0,0,1,0
+3. #title = 0,1,0,0
+4. .box h1 = 0,0,1,1
+5. #title.heading = 0,1,1,0
 */
