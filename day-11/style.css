@@ -1,16 +1,5 @@
 body {
     color: purple;
     font-family: Arial, sans-serif;
+}
     
-}
-
-h1 {
-    color: orange;
-} 
-#title {
-    color: red;
-}
-
-h1 {
-    color: green !important;
-}
