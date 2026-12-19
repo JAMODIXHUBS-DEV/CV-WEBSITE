@@ -5,3 +5,10 @@ body {
 h1 {
     color: orange;
 } 
+#title {
+    color: red;
+}
+
+h1 {
+    color: purple !important;
+}
