@@ -3,16 +3,6 @@ body {
     font-family: Arial, sans-serif;
     border: 3px solid red;
 }
-/*
-Instruction 8: Inheritance observations
-
-1. Color: Inherited from body.
-2. Font-family: Inherited from body.
-3. Border: Not inherited by the heading.
-
-DevTools inspection was unavailable
-on my Android device.
-*/
 
 /*
 Specificity scores:
