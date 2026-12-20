@@ -1,3 +1,10 @@
+:root {
+    --main-color: #1758B7;
+    --accent-color: #F4B400;
+    --text-color: #1A1A1A;
+    --light-bg: hsl(210, 40%, 96%);
+    --white: white;
+}
 body {
     background-color: #f4f7fb;
 }
