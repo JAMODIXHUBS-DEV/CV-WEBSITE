@@ -52,6 +52,10 @@ nav a {
     border: 2px solid var(--accent-color);
 }
 
+section {
+    background-color: var(--white);
+}
+
 a:hover {
     color: var(--accent-color);
 }
