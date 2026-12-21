@@ -57,7 +57,7 @@ a:hover {
 }
 
 .hero {
-    background-image: url("../images/profile.jpg");
+    background-image: url("../images/favicon.jpg");
     background-size: cover;
     background-position: center;
     color: var(--white);
