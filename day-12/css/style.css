@@ -36,13 +36,15 @@ nav a {
 }
 
 #main-title {
+    color: var(--accent-color);
     text-transform: uppercase;
 }
 
 .card {
     background-color: var(--white);
+    border: 2px solid var(--accent-color);
 }
 
-.card {
-    background-color: white;
+a:hover {
+    color: var(--accent-color);
 }
