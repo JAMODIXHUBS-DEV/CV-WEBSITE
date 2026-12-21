@@ -16,13 +16,20 @@ body {
 
 h1, h2, h3 {
     color: var(--main-color);
+    font-weight: 700;
+    letter-spacing: 1px;
     font-family: 'Montserrat', sans-serif;
+}
+
+h2 {
+    text-transform: capitalize;
 }
 
 p {
     color: var(--text-color);
     line-height: 1.6;
     font-size: 1rem;
+    text-align: justify;
 }
 
 a {
