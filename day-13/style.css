@@ -4,8 +4,8 @@
 
 .card {
     width: 320px;
-    margin: 40px auto;
-    padding: 24px;
+    margin: 24px auto;
+    padding: 40px;
     border: 1px solid #c5d0e3;
     border-radius: 12px;
     background-color: white;
