@@ -24,8 +24,6 @@ body {
   border-radius: 50%;
   display: block;
   object-fit: cover;
-  transform: scale(1);
-  clip-path: circle(50%);
   border-radius: 3px solid #800020 ;
 }
 
@@ -33,4 +31,8 @@ body {
 .links a {
     display: block;
     padding: 10px;
+}
+
+section {
+    background-color: var(--white);
 }
