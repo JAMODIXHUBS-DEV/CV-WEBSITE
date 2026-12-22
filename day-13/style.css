@@ -24,9 +24,9 @@ body {
   height: 130px;
   border-radius: 50%;
   display: block;
+  margin: 0 auto 25px;
   object-fit: cover;
-  border-radius: 3px solid #800020
-  text-align: center;
+  border-radius: 3px solid #800020;
 }
 
 .intro {
