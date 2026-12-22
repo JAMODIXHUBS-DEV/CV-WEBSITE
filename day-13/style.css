@@ -10,4 +10,12 @@
     border-radius: 12px;
     background-color: white;
 }
-
+.card img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  transform: scale(1);
+  clip-path: circle(50%);
+  border-radius: 3px solid #800020;
+}
