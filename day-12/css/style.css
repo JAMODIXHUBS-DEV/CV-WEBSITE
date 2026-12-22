@@ -48,7 +48,7 @@ nav a {
     color: var(--main-color);
     text-transform: uppercase;
     text-align: center;
-    font-size: 3rem;
+    font-size: 3rem !important;
     font-weight: 700;
 }
 
