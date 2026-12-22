@@ -40,12 +40,15 @@ a {
 
 nav a {
     text-decoration: none;
+    text-align: center;
+    font-size: 1.3rem;
 }
 
 #main-title {
     color: var(--main-color);
     text-transform: uppercase;
     text-align: center;
+    font-size: 2rem;
 }
 
 .card {
@@ -66,5 +69,5 @@ a:hover {
     background-size: cover;
     background-position: center;
     color: var(--white);
-    padding: 30px;
+    padding: 40px;
 }
