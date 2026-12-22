@@ -2,6 +2,14 @@
     box-sizing: border-box;
 }
 
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f5;
+  margin: 0;
+  padding: 30px 15px;
+  color: #222;
+}
+
 .card {
     width: 320px;
     margin: 24px auto;
@@ -11,7 +19,7 @@
     background-color: white;
 }
 .card img {
-  max-width: 100%;
+  max-width: 130px;
   height: 130px;
   border-radius: 50%;
   display: block;
