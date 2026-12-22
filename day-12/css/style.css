@@ -51,6 +51,7 @@ a {
     color: var(--main-color);
     text-transform: uppercase;
     text-align: center;
+    font-size: 3rem ! important;
 }
 
 .card {
