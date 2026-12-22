@@ -17,6 +17,7 @@ body {
     border: 1px solid #c5d0e3;
     border-radius: 12px;
     background-color: white;
+    text-align: center; 
 }
 .card img {
   max-width: 130px;
