@@ -14,7 +14,7 @@ body {
     width: 320px;
     margin: 24px auto;
     padding: 40px;
-    border: 20px solid #c5d0e3;
+    border: 20px solid #1758B7;
     border-radius: 12px;
     background-color: white;
     text-align: center; 
@@ -39,7 +39,7 @@ body {
     justify-content: center;
     gap: 12px;
 }
-}
+
 .links a {
     display: block;
     padding: 10px 20px;
