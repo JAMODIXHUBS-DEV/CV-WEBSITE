@@ -43,7 +43,6 @@ nav a {
     text-align: center
     font-size: 1.3rem;
     display: flex;
-    justify-content: center;
     gap: 25px;
     
 }
@@ -52,7 +51,7 @@ nav a {
     color: var(--main-color);
     text-transform: uppercase;
     text-align: center;
-    font-size: 2rem !important;
+    font-size: 3rem !important;
     font-weight: 700;
 }
 
