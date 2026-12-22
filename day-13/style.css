@@ -33,10 +33,20 @@ body {
   line-height: 1.7;
   color: #555;
 }
-
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+}
 .links a {
     display: block;
-    padding: 10px;
+    padding: 10px 20px;
+    background-color: #800020;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
 }
 
 section {
