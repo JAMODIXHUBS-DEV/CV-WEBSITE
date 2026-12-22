@@ -49,6 +49,7 @@ nav a {
     text-transform: uppercase;
     text-align: center;
     font-size: 3rem;
+    font-weight: 700;
 }
 
 .card {
