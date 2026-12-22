@@ -28,3 +28,8 @@ body {
   clip-path: circle(50%);
   border-radius: 3px solid #800020 ;
 }
+
+
+.display-links a {
+    display: inline;
+}
