@@ -39,18 +39,18 @@ body {
     justify-content: center;
     gap: 12px;
     margin top: 20px;
-    background-color: #1758B7
 }
 
 .links a {
     display: block;
-    padding: 10px 20px;
+    padding: 12px 20px;
     background-color: #1758B7;
     color: white;
     text-decoration: none;
     border-radius: 8px;
     font-weight: bold;
-    border: 2px solid #F4B400
+    border: 2px solid #F4B400;
+    margin: 6px;
 }
 
 .links a:hover {
