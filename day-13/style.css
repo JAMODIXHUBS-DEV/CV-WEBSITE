@@ -39,5 +39,8 @@ body {
 }
 
 section {
-    background-color: var(--white);
+    background-color: white 
+    padding: 20px;
+    margin-bottom: 20px;
+    
 }
