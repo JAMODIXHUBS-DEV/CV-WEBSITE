@@ -43,10 +43,12 @@ body {
 .links a {
     display: block;
     padding: 10px 20px;
-    background-color: #800020;
+    background-color: #1758B7;
     color: white;
     text-decoration: none;
     border-radius: 8px;
+    font-weight: bold;
+    border: 2px solid #F4B400
 }
     
 section {
