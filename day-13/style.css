@@ -50,6 +50,11 @@ body {
     font-weight: bold;
     border: 2px solid #F4B400
 }
+
+.links a:hover {
+    background-color: #F4B400;
+    color: #1758B7;
+}
     
 section {
     background-color: white;
