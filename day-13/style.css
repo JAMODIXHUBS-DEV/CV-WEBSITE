@@ -25,7 +25,8 @@ body {
   border-radius: 50%;
   display: block;
   object-fit: cover;
-  border-radius: 3px solid #800020 ;
+  border-radius: 3px solid #800020
+    text-align: center;
 }
 
 .intro {
