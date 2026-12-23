@@ -87,5 +87,35 @@ section {
     z-index: 200;
 }
     
+/* Z-index practice */
+.overlap-container {
+    position: relative;
+    height: 180px;
+    margin: 40px 20px;
+}
+
+.box {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    padding: 15px;
+    color: white;
+}
+
+.box-one {
+    background-color: #1758B7;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.box-two {
+    background-color: #F4B400;
+    top: 40px;
+    left: 60px;
+    z-index: 2;
+    color: #1A1A1A;
+}
+
 
 
