@@ -1,1 +1,50 @@
 
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #1A1A1A;
+    background-color: #f4f7fb;
+}
+
+/* Header */
+header {
+    background-color: #0b2a6b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1758B7;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Tall sections */
+section {
+    min-height: 100vh;
+    padding: 40px 25px;
+}
+
+/* Practice box */
+.practice-box {
+    background-color: #F4B400;
+    width: 150px;
+    height: 100px;
+    padding: 20px;
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
