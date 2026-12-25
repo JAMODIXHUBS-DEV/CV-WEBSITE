@@ -2,3 +2,40 @@ nav ul {
     display: flex;
     list-style: none;
 }
+
+/* Flexbox Practice */
+.practice-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    min-height: 200px;
+    background-color: #e8eef7;
+    padding: 20px;
+}
+
+.box {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+
+.box1 {
+    background-color: #1758B7;
+}
+
+.box2 {
+    background-color: #F4B400;
+}
+
+.box3 {
+    background-color: #198754;
+}
+
+.box4 {
+    background-color: #dc3545;
+}
