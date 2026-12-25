@@ -6,7 +6,7 @@ nav ul {
 /* Flexbox Practice */
 .practice-container {
     display: flex;
-    justify-content: center;
+    justify-content: space-around;
     align-items: center;
     gap: 20px;
     min-height: 200px;
