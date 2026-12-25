@@ -62,3 +62,22 @@ nav a {
     text-decoration: none;
     font-weight: bold;
 }
+
+/* Header Layout */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1758B7;
+    padding: 15px 20px;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+}
+
+header nav {
+    background-color: transparent;
+    padding: 0;
+}
