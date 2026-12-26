@@ -103,3 +103,13 @@ header nav {
     border: 1px solid #ddd;
     border-radius: 10px;
 }
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    background-color: #1758B7;
+    color: white;
+}
