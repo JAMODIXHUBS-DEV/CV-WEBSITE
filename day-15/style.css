@@ -81,3 +81,25 @@ header nav {
     background-color: transparent;
     padding: 0;
 }
+
+/* Services Section */
+.services {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* Service Container */
+.service-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual Service Cards */
+.service-card {
+    flex: 1 1 250px;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
