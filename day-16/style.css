@@ -93,3 +93,16 @@ h1 {
     color: white;
 }
 
+
+/* Responsive Grid Areas */
+@media (max-width: 600px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "sidebar"
+            "main"
+            "footer";
+    }
+}
+
