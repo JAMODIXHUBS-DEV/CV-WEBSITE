@@ -65,3 +65,31 @@ h1 {
     grid-area: footer;
 }
 
+
+/* Grid Areas Styling */
+.grid-container > * {
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.header {
+    background-color: #1758B7;
+    color: white;
+}
+
+.sidebar {
+    background-color: #F4B400;
+    color: #1A1A1A;
+}
+
+.main {
+    background-color: #e0e7ff;
+    color: #1A1A1A;
+}
+
+.footer {
+    background-color: #1758B7;
+    color: white;
+}
+
