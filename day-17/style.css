@@ -118,3 +118,13 @@ img {
     display: block;
 }
 
+/* Tablet layout */
+@media (min-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar ul {
+        flex-direction: row;
+    }
+}
