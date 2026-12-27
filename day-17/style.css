@@ -20,7 +20,7 @@ h1 {
 /* Gallery styling */
 .gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: 1fr;
     gap: 16px;
 }
 
@@ -105,3 +105,11 @@ h1 {
             "footer";
     }
 }
+
+/* Mobile-first design */
+
+.navbar ul {
+    display: flex;
+    flex-direction: column;
+}
+
