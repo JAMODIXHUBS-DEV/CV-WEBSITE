@@ -138,3 +138,15 @@ img {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+.btn {
+    background-color: #1758b7;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #0b2a6b;
+}
