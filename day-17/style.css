@@ -105,11 +105,16 @@ h1 {
             "footer";
     }
 }
-
 /* Mobile-first design */
 
 .navbar ul {
     display: flex;
     flex-direction: column;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
