@@ -42,7 +42,12 @@ figure {
     margin: 0 auto;
     width: fit-content;
 }
-
+figure img {
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
 a {
     color: var(--main-color);
     text-decoration: none;
