@@ -113,6 +113,7 @@
     
 </section>
 
+<section id="gallery">
     <h1>JAMODIX Photo Gallery</h1>
 
     <div class="gallery">
@@ -123,6 +124,7 @@
         <img src="images/photo-05.jpg" alt="Merry Christmas">
         <img src="images/photo-06.jpg" alt="Slow down the highway">
     </div>
+</section>
 
 <section id="education">
     <h2>Education</h2>
