@@ -1,3 +1,10 @@
+:root {
+    --main-color: #1758b7;
+    --accent-color: #f4b400;
+    --text-color: #1a1a1a;
+    --light-bg: hsl(210, 40%, 96%);
+    --white: #ffffff;
+}
 
 /* General styling */
 * {
