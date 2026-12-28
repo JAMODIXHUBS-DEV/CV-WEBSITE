@@ -38,10 +38,9 @@ p {
 }
 figure {
     text-align: center;
-}
-figure img {
     display: block;
     margin: 0 auto;
+    width: fit-content;
 }
 
 a {
