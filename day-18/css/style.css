@@ -39,6 +39,10 @@ p {
 figure {
     text-align: center;
 }
+figure img {
+    display: block;
+    margin: 0 auto;
+}
 
 a {
     color: var(--main-color);
@@ -94,7 +98,7 @@ a:hover {
 .navbar a {
     color: white;
     text-decoration: none;
-    font-size: 1.2rem;
+    font-size: 1.5rem;
 }
 
 /* Day 14: Fixed Back-to-Top Button */
